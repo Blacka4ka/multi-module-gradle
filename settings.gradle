@@ -1,0 +1,4 @@
+rootProject.name = 'multimodule-demo'
+
+include 'core'
+include 'app'

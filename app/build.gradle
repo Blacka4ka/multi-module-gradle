@@ -1,0 +1,11 @@
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'com.demo.app.App'
+}
+
+dependencies {
+    implementation project(':core')
+}
